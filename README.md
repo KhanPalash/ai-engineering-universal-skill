@@ -120,7 +120,7 @@ Works with **any agent** that can:
 
 ## 🙏 Credits
 
-- **Palash Khan** — Creator & maintainer — [khanscreations.pages.dev](https://khanscreations.pages.dev/)
+- **Khan Palash** — Creator & maintainer — [KhansCreations](https://khanscreations.pages.dev/)
 - **Community** — All the open-source tools that make this stack possible
 ---
 
