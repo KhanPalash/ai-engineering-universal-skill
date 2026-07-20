@@ -71,7 +71,7 @@ npx prisma generate
 | Testing | Vitest (unit) + Playwright (E2E) |
 | CI/CD | GitHub Actions |
 
-## 🎬 6 Phases
+## 📋 6 Phases
 
 | Phase | Title | Deliverable |
 |-------|-------|-------------|
