@@ -92,7 +92,7 @@ Works with **any agent** that can:
 | **Claude Code** | Copy to `.claude/skills/ai-engineering-universal/` |
 | **OpenCode** | Copy to `.opencode/skills/ai-engineering-universal/` |
 | **OpenClaude** | Copy to `.openclaude/skills/ai-engineering-universal/` |
-| **Hermes** | `skill_manage install jsm-ai-engineering-2026` or copy to `~/.hermes/skills/` |
+| **Hermes** | `skill_manage install ai-engineering-universal-skill` or copy to `~/.hermes/skills/` |
 | **Cursor** | Copy to `.cursor/skills/ai-engineering-universal/` |
 | **Windsurf** | Copy to `.windsurf/skills/ai-engineering-universal/` |
 | **Any Agent** | Copy skill folder to your agent's skill directory |

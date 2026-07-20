@@ -2,7 +2,7 @@
 name: ai-engineering-universal-skill
 description: 6-file SPEC-driven methodology for architecture-first AI development workflow, production SaaS stack (Next.js 15, Prisma, Clerk, Liveblocks, Trigger.dev, CodeRabbit)
 version: 1.0.0
-author: Palash Khan
+author: Khan Palash
 tags:
   - spec-driven-development
   - ai-engineering
