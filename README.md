@@ -89,13 +89,13 @@ Works with **any agent** that can:
 
 | Agent | Installation |
 |-------|--------------|
-| **Claude Code** | Copy to `.claude/skills/ai-engineering-universal/` |
-| **OpenCode** | Copy to `.opencode/skills/ai-engineering-universal/` |
-| **OpenClaude** | Copy to `.openclaude/skills/ai-engineering-universal/` |
+| **Claude Code** | Copy `ai-engineering-universal-skill/` to `.claude/skills/` |
+| **OpenCode** | Copy `ai-engineering-universal-skill/` to `.opencode/skills/` |
+| **OpenClaude** | Copy `ai-engineering-universal-skill/` to `.openclaude/skills/` |
 | **Hermes** | `skill_manage install ai-engineering-universal-skill` or copy to `~/.hermes/skills/` |
-| **Cursor** | Copy to `.cursor/skills/ai-engineering-universal/` |
-| **Windsurf** | Copy to `.windsurf/skills/ai-engineering-universal/` |
-| **Any Agent** | Copy skill folder to your agent's skill directory |
+| **Cursor** | Copy `ai-engineering-universal-skill/` to `.cursor/skills/` |
+| **Windsurf** | Copy `ai-engineering-universal-skill/` to `.windsurf/skills/` |
+| **Any Agent** | Copy `ai-engineering-universal-skill/` folder to your agent's skill directory |
 
 ## 📋 Universal Commands (Work in Any Agent)
 
