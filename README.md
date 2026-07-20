@@ -1,7 +1,5 @@
 # AI Engineering — Universal Agent Skill
 
-> **Source:** [JavaScript Mastery YouTube](https://youtu.be/14RP8liACqo) — "How Senior Engineers Actually Build With AI in 2026"
-
 A production-ready **SPEC-driven development** methodology and **architecture-first AI workflow** for building SaaS applications with AI agents (Claude Code, OpenCode, OpenClaude, Hermes, Cursor, Windsurf, etc.).
 
 ## 🎯 What This Gives You
@@ -9,9 +7,8 @@ A production-ready **SPEC-driven development** methodology and **architecture-fi
 | Artifact | Purpose |
 |----------|---------|
 | **6 SPEC files** (`.ai_engineer/`) | Shared context for ALL AI agents — eliminates hallucination, ensures consistency |
-| **6-phase workflow** | Step-by-step from project init → AI features + deploy (3h40m video mapped) |
+| **6-phase workflow** | Step-by-step from project init → AI features + deploy |
 | **Production tech stack** | Next.js 15, Prisma, Clerk, Liveblocks, Trigger.dev, CodeRabbit, Vercel |
-| **Task templates** | GitHub Issues with Definition of Done, acceptance criteria, estimates |
 | **Universal commands** | `ai-eng-init`, `ai-eng-phase`, `ai-eng-stack`, `ai-eng-tasks`, `ai-eng-context` |
 
 ## 🚀 Quick Start
@@ -74,18 +71,16 @@ npx prisma generate
 | Testing | Vitest (unit) + Playwright (E2E) |
 | CI/CD | GitHub Actions |
 
-## 🎬 6 Phases (from video)
+## 🎬 6 Phases
 
-| Phase | Title | Timestamp | Deliverable |
-|-------|-------|-----------|-------------|
-| 1 | Project Setup & Toolchain | 0:03:15 – 0:14:30 | Next.js, TS, Tailwind, ESLint, Prisma, tRPC, CI/CD |
-| 2 | Context Prep — 6-File Methodology | 0:14:31 – 0:39:50 | All 6 SPEC files → `.ai_engineer/` |
-| 3 | UI Primitives + Layout | 0:39:51 – 0:58:16 | Radix+CVA component library, dark mode |
-| 4 | Auth (Clerk) + Project CRUD | 0:58:17 – 1:31:00 | Full-stack auth, orgs, tRPC CRUD, optimistic UI |
-| 5 | Editor: Liveblocks Canvas | 1:31:00 – 2:46:18 | Multiplayer canvas, Y.js, presence, comments, auto-save |
-| 6 | AI Features + Trigger.dev + Deploy | 2:46:19 – 3:50:28 | AI architecture/spec generators, background jobs, CodeRabbit, Vercel |
-
-## 🤖 Universal Agent Compatibility
+| Phase | Title | Deliverable |
+|-------|-------|-------------|
+| 1 | Project Setup & Toolchain | Next.js, TS, Tailwind, ESLint, Prisma, tRPC, CI/CD |
+| 2 | Context Prep — 6-File Methodology | All 6 SPEC files → `.ai_engineer/` |
+| 3 | UI Primitives + Layout | Radix+CVA component library, dark mode |
+| 4 | Auth (Clerk) + Project CRUD | Full-stack auth, orgs, tRPC CRUD, optimistic UI |
+| 5 | Editor: Liveblocks Canvas | Multiplayer canvas, Y.js, presence, comments, auto-save |
+| 6 | AI Features + Trigger.dev + Deploy | AI architecture/spec generators, background jobs, CodeRabbit, Vercel |
 
 Works with **any agent** that can:
 - Read markdown files from project directory
@@ -107,14 +102,14 @@ Works with **any agent** that can:
 | Command | Description |
 |---------|-------------|
 | `ai-eng-init` | Scaffold the 6-file SPEC methodology in `.ai_engineer/` |
-| `ai-eng-phase <1-6>` | Show phase details + checklist (from video timestamps) |
+| `ai-eng-phase <1-6>` | Show phase details + checklist |
 | `ai-eng-stack` | Print the production tech stack with versions |
 | `ai-eng-tasks` | Generate GitHub issues from TASKS.md template |
 | `ai-eng-context` | Copy all 6 context files to AI agent context window |
 
 > **Note:** In Hermes, prefix with `/` (e.g., `/ai-eng-init`). In other agents, use as prompts or configure as aliases/slash commands.
 
-## 🧠 Pro Tips (from video)
+## 🧠 Pro Tips
 
 1. **AI as Architecture Partner** — Don't ask AI to code first. Feed it the 6 SPEC files, then ask for implementation.
 2. **Live Context** — Keep `.ai_engineer/` in sync. Schema change → update `DATA_MODEL.md` → `npx prisma generate` → types propagate everywhere.
@@ -129,9 +124,8 @@ MIT — Free to use, modify, distribute.
 
 ## 🙏 Credits
 
-- **JavaScript Mastery** — Original video & methodology
+- **Palash Khan** — Creator & maintainer
 - **Community** — All the open-source tools that make this stack possible
-
 ---
 
 **Star ⭐ this repo if it helps you build production SaaS faster with AI!**

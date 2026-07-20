@@ -1,8 +1,8 @@
 ---
-name: jsm-ai-engineering-2026
-description: JavaScript Mastery "How Senior Engineers Build with AI 2026" — 6-file SPEC-driven methodology, architecture-first AI development workflow, production SaaS stack (Next.js 15, Prisma, Clerk, Liveblocks, Trigger.dev, CodeRabbit)
+name: ai-engineering-universal-skill
+description: 6-file SPEC-driven methodology for architecture-first AI development workflow, production SaaS stack (Next.js 15, Prisma, Clerk, Liveblocks, Trigger.dev, CodeRabbit)
 version: 1.0.0
-author: JavaScript Mastery
+author: Palash Khan
 tags:
   - spec-driven-development
   - ai-engineering
@@ -15,9 +15,9 @@ tags:
   - architecture-first
 ---
 
-# JSM AI Engineering 2026 — Universal Skill
+# AI Engineering Universal Skill
 
-**Source:** [JavaScript Mastery YouTube](https://youtu.be/14RP8liACqo) — "How Senior Engineers Actually Build With AI in 2026"
+A production-ready **SPEC-driven development** methodology and **architecture-first AI workflow** for building SaaS applications with AI agents (Claude Code, OpenCode, OpenClaude, Hermes, Cursor, Windsurf, etc.).
 
 ## Universal Agent Compatibility
 
@@ -31,7 +31,7 @@ This skill works with **any AI agent** that can:
 | **Claude Code** | Copy to `.claude/skills/ai-engineering-universal/` |
 | **OpenCode** | Copy to `.opencode/skills/ai-engineering-universal/` |
 | **OpenClaude** | Copy to `.openclaude/skills/ai-engineering-universal/` |
-| **Hermes** | `skill_manage install jsm-ai-engineering-2026` or copy to `~/.hermes/skills/` |
+| **Hermes** | `skill_manage install ai-engineering-universal-skill` or copy to `~/.hermes/skills/` |
 | **Cursor** | Copy to `.cursor/skills/ai-engineering-universal/` |
 | **Windsurf** | Copy to `.windsurf/skills/ai-engineering-universal/` |
 | **Any Agent** | Copy skill folder to your agent's skill directory |
@@ -43,7 +43,7 @@ This skill works with **any AI agent** that can:
 | Command | Description |
 |---------|-------------|
 | `ai-eng-init` | Scaffold the 6-file SPEC methodology in `.ai_engineer/` |
-| `ai-eng-phase <1-6>` | Show phase details + checklist (from video timestamps) |
+| `ai-eng-phase <1-6>` | Show phase details + checklist |
 | `ai-eng-stack` | Print the production tech stack with versions |
 | `ai-eng-tasks` | Generate GitHub issues from TASKS.md template |
 | `ai-eng-context` | Copy all 6 context files to AI agent context window |
