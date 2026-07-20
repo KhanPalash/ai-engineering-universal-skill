@@ -118,13 +118,9 @@ Works with **any agent** that can:
 5. **Trigger.dev > Cron** — Retries, throttling, scheduling, versioning built-in. No serverless timeouts.
 6. **Liveblocks + Y.js** — Conflict-free real-time. Don't rebuild Socket.io unless massive scale.
 
-## 📄 License
-
-MIT — Free to use, modify, distribute.
-
 ## 🙏 Credits
 
-- **Palash Khan** — Creator & maintainer
+- **Palash Khan** — Creator & maintainer — [khanscreations.pages.dev](https://khanscreations.pages.dev/)
 - **Community** — All the open-source tools that make this stack possible
 ---
 
