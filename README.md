@@ -8,7 +8,7 @@ A production-ready **SPEC-driven development** methodology and **architecture-fi
 
 | Artifact | Purpose |
 |----------|---------|
-| **6 SPEC files** (`.hermes/`) | Shared context for ALL AI agents — eliminates hallucination, ensures consistency |
+| **6 SPEC files** (`.ai_engineer/`) | Shared context for ALL AI agents — eliminates hallucination, ensures consistency |
 | **6-phase workflow** | Step-by-step from project init → AI features + deploy (3h40m video mapped) |
 | **Production tech stack** | Next.js 15, Prisma, Clerk, Liveblocks, Trigger.dev, CodeRabbit, Vercel |
 | **Task templates** | GitHub Issues with Definition of Done, acceptance criteria, estimates |
@@ -30,7 +30,7 @@ npm install @prisma/client @trpc/server @trpc/client @trpc/react-query @trpc/nex
 npm install -D prisma @types/node eslint prettier husky lint-staged knip @playwright/test vitest
 
 # 3. Initialize 6-file SPEC methodology
-mkdir -p .hermes
+mkdir -p .ai_engineer
 # Copy templates from SKILL.md or use: ai-eng-init
 
 # 4. Generate types from Prisma schema
@@ -39,10 +39,10 @@ npx prisma generate
 # 5. Build Phase 3 → 6
 ```
 
-## 📁 The 6 SPEC Files (`.hermes/`)
+## 📁 The 6 SPEC Files (`.ai_engineer/`)
 
 ```
-.hermes/
+.ai_engineer/
 ├── SPEC.md            # Product spec: what, who, metrics, non-goals, stack decisions
 ├── ARCHITECTURE.md    # System design: components, data flow, folder structure, security
 ├── DATA_MODEL.md      # Prisma schema → end-to-end TypeScript types
@@ -79,7 +79,7 @@ npx prisma generate
 | Phase | Title | Timestamp | Deliverable |
 |-------|-------|-----------|-------------|
 | 1 | Project Setup & Toolchain | 0:03:15 – 0:14:30 | Next.js, TS, Tailwind, ESLint, Prisma, tRPC, CI/CD |
-| 2 | Context Prep — 6-File Methodology | 0:14:31 – 0:39:50 | All 6 SPEC files → `.hermes/` |
+| 2 | Context Prep — 6-File Methodology | 0:14:31 – 0:39:50 | All 6 SPEC files → `.ai_engineer/` |
 | 3 | UI Primitives + Layout | 0:39:51 – 0:58:16 | Radix+CVA component library, dark mode |
 | 4 | Auth (Clerk) + Project CRUD | 0:58:17 – 1:31:00 | Full-stack auth, orgs, tRPC CRUD, optimistic UI |
 | 5 | Editor: Liveblocks Canvas | 1:31:00 – 2:46:18 | Multiplayer canvas, Y.js, presence, comments, auto-save |
@@ -89,7 +89,7 @@ npx prisma generate
 
 Works with **any agent** that can:
 - Read markdown files from project directory
-- Accept prompts like "Read `.hermes/*.md` then implement..."
+- Accept prompts like "Read `.ai_engineer/*.md` then implement..."
 - Execute shell commands (`prisma generate`, `gh issue create`, etc.)
 
 | Agent | Installation |
@@ -106,7 +106,7 @@ Works with **any agent** that can:
 
 | Command | Description |
 |---------|-------------|
-| `ai-eng-init` | Scaffold the 6-file SPEC methodology in `.hermes/` |
+| `ai-eng-init` | Scaffold the 6-file SPEC methodology in `.ai_engineer/` |
 | `ai-eng-phase <1-6>` | Show phase details + checklist (from video timestamps) |
 | `ai-eng-stack` | Print the production tech stack with versions |
 | `ai-eng-tasks` | Generate GitHub issues from TASKS.md template |
@@ -117,7 +117,7 @@ Works with **any agent** that can:
 ## 🧠 Pro Tips (from video)
 
 1. **AI as Architecture Partner** — Don't ask AI to code first. Feed it the 6 SPEC files, then ask for implementation.
-2. **Live Context** — Keep `.hermes/` in sync. Schema change → update `DATA_MODEL.md` → `npx prisma generate` → types propagate everywhere.
+2. **Live Context** — Keep `.ai_engineer/` in sync. Schema change → update `DATA_MODEL.md` → `npx prisma generate` → types propagate everywhere.
 3. **GitHub Issues from TASKS.md** — `gh issue create` for each checkbox → trackable, assignable, reviewable.
 4. **CodeRabbit = Junior Reviewer** — Catches security, perf, bugs, type errors. You review architecture.
 5. **Trigger.dev > Cron** — Retries, throttling, scheduling, versioning built-in. No serverless timeouts.

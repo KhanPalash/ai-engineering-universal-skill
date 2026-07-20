@@ -23,7 +23,7 @@ tags:
 
 This skill works with **any AI agent** that can:
 - Read markdown files from the project directory
-- Accept prompts like "Read `.hermes/*.md` then implement..."
+- Accept prompts like "Read `.ai_engineer/*.md` then implement..."
 - Execute shell commands (`prisma generate`, `gh issue create`, etc.)
 
 | Agent | Installation |
@@ -42,7 +42,7 @@ This skill works with **any AI agent** that can:
 
 | Command | Description |
 |---------|-------------|
-| `ai-eng-init` | Scaffold the 6-file SPEC methodology in `.hermes/` |
+| `ai-eng-init` | Scaffold the 6-file SPEC methodology in `.ai_engineer/` |
 | `ai-eng-phase <1-6>` | Show phase details + checklist (from video timestamps) |
 | `ai-eng-stack` | Print the production tech stack with versions |
 | `ai-eng-tasks` | Generate GitHub issues from TASKS.md template |
@@ -52,12 +52,12 @@ This skill works with **any AI agent** that can:
 
 ---
 
-## The 6-File SPEC Methodology (`.hermes/`)
+## The 6-File SPEC Methodology (`.ai_engineer/`)
 
 Create these 6 files **before** writing any code. They become the shared context for **ALL AI agents** (Claude Code, OpenCode, OpenClaude, Hermes, Cursor, Windsurf, etc.).
 
 ```
-.hermes/
+.ai_engineer/
 ├── SPEC.md            # Product spec: what, who, success metrics, non-goals
 ├── ARCHITECTURE.md    # System design: components, data flow, folder structure, security boundaries
 ├── DATA_MODEL.md      # Prisma schema → end-to-end TypeScript types
@@ -70,7 +70,7 @@ Create these 6 files **before** writing any code. They become the shared context
 
 ```bash
 # Run in project root
-mkdir -p .hermes
+mkdir -p .ai_engineer
 # Then paste templates below into each file
 ```
 
