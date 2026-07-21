@@ -406,7 +406,7 @@ export const buttonVariants = cva(
 - [ ] Set up Vercel deployment
 
 ## Phase 2: Context Prep — 6-File Methodology (0:14:31 – 0:39:50)
-- [ ] Create all 6 SPEC files in `.hermes/`
+- [ ] Create all 6 SPEC files in `.ai-engineering/`
 - [ ] Define product spec (SPEC.md)
 - [ ] Design system architecture (ARCHITECTURE.md)
 - [ ] Define data models (DATA_MODEL.md)
