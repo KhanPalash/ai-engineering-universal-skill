@@ -476,18 +476,18 @@ body:
 
 | Layer | Technology | Version |
 |-------|------------|---------|
-| Framework | Next.js | 15 (App Router) |
-| Language | TypeScript | 5.5+ |
-| Styling | Tailwind CSS | v4 |
+| Framework | Next.js | Latest (App Router) |
+| Language | TypeScript | Latest |
+| Styling | Tailwind CSS | Latest |
 | UI Primitives | Radix UI + CVA | Latest |
 | Forms | React Hook Form + Zod | Latest |
-| Database | PostgreSQL | 16+ (Neon/Supabase) |
+| Database | PostgreSQL | Latest (Neon/Supabase) |
 | ORM | Prisma | Latest |
-| Auth | Clerk | Latest |
-| API | tRPC | v11 |
-| Real-time | Liveblocks + Y.js | Latest |
-| Background Jobs | Trigger.dev | Latest |
-| AI SDK | Vercel AI SDK | Latest |
+| Auth | **Ask user** (Clerk recommended, full-stack, orgs, MFA, webhooks) |
+| API | tRPC | Latest |
+| Real-time | **Ask user** (Liveblocks + Y.js recommended, CRDT) |
+| Background Jobs | Trigger.dev | Latest (durable, retries, scheduling) |
+| AI SDK | Vercel AI SDK | Latest (streaming, tools) |
 | Deployment | Vercel | — |
 | Code Review | CodeRabbit | — |
 | Testing | Vitest + Playwright | Latest |
@@ -495,23 +495,23 @@ body:
 
 ---
 
-## 6 Phases (from Video)
+## 6 Phases
 
-| Phase | Title | Timestamp | Deliverable |
-|-------|-------|-----------|-------------|
-| 1 | Project Setup & Toolchain | 0:03:15 – 0:14:30 | Next.js, TS, Tailwind, ESLint, Prisma, tRPC, CI/CD |
-| 2 | Context Prep — 6-File Methodology | 0:14:31 – 0:39:50 | All 6 SPEC files → `.hermes/` |
-| 3 | UI Primitives + Layout | 0:39:51 – 0:58:16 | Radix+CVA component library, dark mode |
-| 4 | Auth (Clerk) + Project CRUD | 0:58:17 – 1:31:00 | Full-stack auth, orgs, tRPC CRUD, optimistic UI |
-| 5 | Editor: Liveblocks Canvas | 1:31:00 – 2:46:18 | Multiplayer canvas, Y.js, presence, comments, auto-save |
-| 6 | AI Features + Trigger.dev + Deploy | 2:46:19 – 3:50:28 | AI architecture/spec generators, background jobs, CodeRabbit, Vercel |
+| Phase | Title | Deliverable |
+|-------|-------|-------------|
+| 1 | Project Setup & Toolchain | Next.js, TS, Tailwind, ESLint, Prisma, tRPC, CI/CD |
+| 2 | Context Prep — 6-File Methodology | All 6 SPEC files → `.ai_engineer/` |
+| 3 | UI Primitives + Layout | Radix+CVA component library, dark mode |
+| 4 | Auth (Clerk) + Project CRUD | Full-stack auth, orgs, tRPC CRUD, optimistic UI |
+| 5 | Editor: Liveblocks Canvas | Multiplayer canvas, Y.js, presence, comments, auto-save |
+| 6 | AI Features + Trigger.dev + Deploy | AI architecture/spec generators, background jobs, CodeRabbit, Vercel |
 
 ---
 
-## Pro Tips (from Video)
+## Pro Tips
 
 1. **AI as Architecture Partner** — Don't ask AI to code first. Feed it the 6 SPEC files, then ask for implementation.
-2. **Live Context** — Keep `.hermes/` in sync. Schema change → update `DATA_MODEL.md` → `npx prisma generate` → types propagate everywhere.
+2. **Live Context** — Keep `.ai_engineer/` in sync. Schema change → update `DATA_MODEL.md` → `npx prisma generate` → types propagate everywhere.
 3. **GitHub Issues from TASKS.md** — `gh issue create` for each checkbox → trackable, assignable, reviewable.
 4. **CodeRabbit = Junior Reviewer** — Catches security, perf, bugs, type errors. You review architecture.
 5. **Trigger.dev > Cron** — Retries, throttling, scheduling, versioning built-in. No serverless timeouts.

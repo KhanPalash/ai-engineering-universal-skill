@@ -54,21 +54,21 @@ npx prisma generate
 
 | Layer | Technology |
 |-------|------------|
-| Framework | Next.js 15 (App Router, Server Components) |
-| Language | TypeScript 5.5+ |
-| Styling | Tailwind CSS v4 |
+| Framework | Next.js (latest, App Router, Server Components) |
+| Language | TypeScript (latest) |
+| Styling | Tailwind CSS (latest) |
 | UI Primitives | Radix UI + Class Variance Authority (CVA) |
 | Forms | React Hook Form + Zod |
-| Database | PostgreSQL 16+ (Neon/Supabase) |
-| ORM | Prisma (auto-generates TS types) |
-| Auth | Clerk (full-stack, orgs, MFA, webhooks) |
-| API | tRPC v11 / Next.js Route Handlers |
-| Real-time | Liveblocks + Y.js (CRDT) |
-| Background Jobs | Trigger.dev (durable, retries, scheduling) |
-| AI SDK | Vercel AI SDK (streaming, tools) |
+| Database | PostgreSQL (latest, Neon/Supabase) |
+| ORM | Prisma (latest, auto-generates TS types) |
+| Auth | Clerk (latest, full-stack, orgs, MFA, webhooks) |
+| API | tRPC (latest) / Next.js Route Handlers |
+| Real-time | Liveblocks + Y.js (CRDT, latest) |
+| Background Jobs | Trigger.dev (latest, durable, retries, scheduling) |
+| AI SDK | Vercel AI SDK (latest, streaming, tools) |
 | Deployment | Vercel (preview + prod, edge runtime) |
-| Code Review | CodeRabbit (AI-powered PR reviews) |
-| Testing | Vitest (unit) + Playwright (E2E) |
+| Code Review | CodeRabbit (latest, AI-powered PR reviews) |
+| Testing | Vitest (latest) + Playwright (latest, E2E) |
 | CI/CD | GitHub Actions |
 
 ## 📋 6 Phases
